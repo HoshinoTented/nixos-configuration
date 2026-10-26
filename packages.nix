@@ -3,6 +3,16 @@
   imports = [ ./packages/emacs.nix ];
 
   programs.firefox.enable = true;
+  security.pki.caCertificateBlacklist = [
+    # CVE-2026-111943
+    "Comodo AAA Services root"
+    # https://hg-edge.mozilla.org/projects/nss/rev/26d38a0c3fb81e7fb2acedbaf4c42dd21dce0517
+    "emSign ECC Root CA - G3"
+    # https://hg-edge.mozilla.org/projects/nss/rev/8159223c48ceeb1273a1915bca95a517294ab0e0
+    "emSign Root CA - C1"
+    "emSign ECC Root CA - C3"
+  ];
+
   programs.zsh.enable = true;
 
   # This may require a reboot
@@ -25,6 +35,9 @@
     # coreutils replacements
     bat fd eza htop
   ];
+
+  programs.nix-ld.enable = true;
+  programs.nix-ld.libraries = with pkgs; [];
 
   # OpenTabletDriver
   ## If you use multiple monitor and the mapping is only half screen
@@ -73,7 +86,9 @@
   # Java
   programs.java = {
     enable = true;
-    package = pkgs.jdk25;
+    package = pkgs.zulu25.override {
+      enableJavaFX = true;
+    };
   };
 
   # Meowpad
