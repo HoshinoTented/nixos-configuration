@@ -13,6 +13,7 @@ with pkgs;
     banacorn.agda-mode
     mkhl.direnv
     myriad-dreamin.tinymist
+    vue.volar
     # anthropic.claude-code
   ] ++ vscode-utils.extensionsFromVscodeMarketplace [
     {

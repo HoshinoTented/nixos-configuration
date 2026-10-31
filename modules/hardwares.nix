@@ -68,9 +68,11 @@
   networking.firewall = {
     enable = true;
     allowedTCPPorts = [
+      11451   # general port for temporary use
       53317   # localsend
     ];
     allowedUDPPorts = [
+      11451   # general port for temporary use
       53317
     ];
   };
