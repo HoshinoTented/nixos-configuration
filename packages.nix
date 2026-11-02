@@ -72,7 +72,7 @@
     # between wayland and x11 you need to set environment variable by your own.
     
     # suppress wayland warning
-    fcitx5.waylandFrontend = true;
+    # fcitx5.waylandFrontend = true;
   };
 
   # steam, require allowUnfree

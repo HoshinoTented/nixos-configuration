@@ -14,10 +14,6 @@ in
     "$HOME/.local/bin"
   ];
 
-  # home.file = {
-  #   ".xprofile".source = ./dots/.xprofile;
-  # };
-
   programs.zsh = {
     enable = true;
     enableCompletion = true;
@@ -32,6 +28,7 @@ in
       gamma15 = "xgamma -gamma 1.5";
       gamma20 = "xgamma -gamma 2.0";
       code = "codium";
+      nix-repl = "nix repl --expr '{ pkgs = (builtins.getFlake \"nixpkgs\").legacyPackages.${pkgs.stdenv.hostPlatform.system}; }'";
     };
 
     initContent = ''
