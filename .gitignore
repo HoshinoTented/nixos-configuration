@@ -2,6 +2,7 @@
 # each time you run nixos-rebuild
 
 # flake.lock
+result
 
 # Emacs
 *~

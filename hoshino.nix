@@ -27,7 +27,6 @@ in
       gamma10 = "xgamma -gamma 1.0";
       gamma15 = "xgamma -gamma 1.5";
       gamma20 = "xgamma -gamma 2.0";
-      code = "codium";
       nix-repl = "nix repl --expr '{ pkgs = (builtins.getFlake \"nixpkgs\").legacyPackages.${pkgs.stdenv.hostPlatform.system}; }'";
     };
 
