@@ -2,12 +2,7 @@
 {
   # kernel
   # boot.kernelPackages = pkgs.linuxPackages_latest;
-  boot.kernelParams = [
-    "amdgpu.dpm=1"
-    "amdgpu.gpu_recovery=1"
-    "amdgpu.vm_fault_stop=0"
-    "amdgpu.ppfeaturemask=0xfffd7fff"
-  ];
+  boot.kernelParams = [];
   hardware.enableRedistributableFirmware = true;
 
   # Swap
