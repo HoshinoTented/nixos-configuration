@@ -88,5 +88,6 @@ in
     jetbrains-toolbox
     (pkgs.callPackage ./packages/vscode-pkg.nix {})
     thunderbird vlc
+    libreoffice
   ];
 }
